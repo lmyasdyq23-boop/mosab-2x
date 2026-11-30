@@ -1,31 +1,147 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MOSAB 2X</title>
+<title>MOSAB STORE | متجر مصعب</title>
 <style>
-body{margin:0;font-family:Arial;background:#0f0f0f;color:white;text-align:center}
-header{padding:50px 20px;background:linear-gradient(135deg,#ff0055,#7a00ff)}
-header h1{font-size:50px;margin:0}
-header p{font-size:20px}
-.btn{display:inline-block;margin:10px;padding:15px 25px;background:#25D366;color:white;text-decoration:none;border-radius:30px;font-weight:bold;font-size:18px}
-.btn2{background:#0088cc}
-.card{background:#1e1e1e;margin:20px;padding:20px;border-radius:20px}
-.card h2{color:#ffcc00}
-footer{padding:20px;color:#888}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{background:#07070d;color:#fff;overflow-x:hidden}
+a{text-decoration:none;color:#fff}
+.top{position:fixed;top:0;left:0;right:0;z-index:99;background:rgba(7,7,13,.9);backdrop-filter:blur(10px);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #222}
+.logo{font-weight:900;font-size:19px;letter-spacing:1px}
+.logo span{color:#a855f7}
+.btn-top{background:#a855f7;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px}
+.hero{padding:110px 18px 30px;text-align:center;background:radial-gradient(circle at 50% 0%,#4c1d95 0%,#07070d 60%)}
+.avatar{width:110px;height:110px;border-radius:50%;border:4px solid #a855f7;object-fit:cover;background:#222;display:flex;align-items:center;justify-content:center;font-size:45px;font-weight:900;margin:0 auto 14px;box-shadow:0 0 30px #a855f7}
+.hero h1{font-size:34px;font-weight:900}
+.hero h1 span{background:linear-gradient(90deg,#a855f7,#ec4899,#f43f5e);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#cbd5e1;margin:10px auto;max-width:520px;line-height:1.7;font-size:15px}
+.badge{display:inline-block;background:#1e1e2e;border:1px solid #333;padding:6px 14px;border-radius:999px;font-size:13px;margin-top:6px}
+.socials{display:flex;justify-content:center;gap:12px;margin:22px 0;flex-wrap:wrap}
+.socials a{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;background:#15151f;border:1px solid #2a2a3a;transition:.2s}
+.socials a:hover{transform:translateY(-4px) scale(1.05);border-color:#a855f7}
+.socials svg{width:26px;height:26px;fill:#fff}
+.socials a.yt{background:#ff0000}
+.socials a.fb{background:#1877F2}
+.socials a.tg{background:#229ED9}
+.socials a.ig{background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.socials a.wa{background:#25D366}
+.stats{display:flex;justify-content:center;gap:12px;margin:10px 0 20px}
+.stat{background:#12121c;border:1px solid #262637;padding:12px 10px;border-radius:16px;flex:1;max-width:150px}
+.stat b{font-size:18px;display:block}
+.stat span{font-size:12px;color:#94a3b8}
+.section{padding:20px 16px;max-width:700px;margin:auto}
+.section h2{font-size:20px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#12121c;border:1px solid #262637;border-radius:18px;padding:16px;text-align:center}
+.card .icon{font-size:32px;margin-bottom:8px}
+.card h3{font-size:16px;margin-bottom:6px}
+.card p{font-size:13px;color:#94a3b8;line-height:1.5;min-height:38px}
+.card a{display:block;background:#fff;color:#000;padding:10px;border-radius:12px;font-weight:800;margin-top:10px;font-size:14px}
+.card a.purple{background:#a855f7;color:#fff}
+.card a.green{background:#25D366;color:#fff}
+.card a.blue{background:#229ED9;color:#fff}
+.banner{background:linear-gradient(90deg,#7c3aed,#db2777);border-radius:20px;padding:20px;text-align:center;margin:10px 0}
+.banner h3{font-size:19px}
+.banner p{font-size:13px;margin:8px 0 14px;color:#fde68a}
+.banner a{background:#fff;color:#000;padding:11px 20px;border-radius:999px;font-weight:900;display:inline-block}
+.videos{display:grid;gap:12px}
+.video{background:#12121c;border:1px solid #262637;border-radius:18px;overflow:hidden}
+.video img{width:100%;height:160px;object-fit:cover;display:block}
+.video div{padding:14px}
+.video h3{font-size:15px}
+.video p{font-size:12px;color:#94a3b8;margin:6px 0 10px}
+.video a{color:#a855f7;font-weight:800;font-size:14px}
+footer{text-align:center;padding:25px;color:#64748b;font-size:13px;border-top:1px solid #1e1e2e;margin-top:20px}
+.float-wa{position:fixed;bottom:18px;left:18px;background:#25D366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px rgba(37,211,102,.5);z-index:99}
+.float-wa svg{width:30px;height:30px;fill:#fff}
 </style>
 </head>
 <body>
-<header>
-<h1>MOSAB 2X 🔥</h1>
-<p>الموقع الرسمي - ملفات مودات وشروحات</p>
-<a class="btn" href="https://wa.me/249000000000">واتساب</a>
-<a class="btn btn2" href="https://t.me/">تيليجرام</a>
-</header>
-<div class="card"><h2>🎮 مودات</h2><p>قريباً كل المودات هنا</p></div>
-<div class="card"><h2>📚 شروحات</h2><p>شروحات حصرية</p></div>
-<div class="card"><h2>🔥 جديد</h2><p>تابعنا للمزيد</p></div>
-<footer>© 2026 MOSAB 2X</footer>
+
+<div class="top">
+  <div class="logo">MOSAB <span>STORE</span></div>
+  <a class="btn-top" href="https://wa.me/249968668889" target="_blank">اطلب الآن</a>
+</div>
+
+<div class="hero">
+  <div class="avatar">M</div>
+  <h1>MOSAB <span>STORE</span></h1>
+  <p>أفضل متجر مودات وملفات ببجي موبايل 🔥<br>ملفات آمنة • شروحات كاملة • دعم سريع على الواتساب</p>
+  <div class="badge">✅ موثوق • ⚡ تحديثات مستمرة • 🛡️ آمن 100%</div>
+
+  <div class="socials">
+    <a class="yt" href="https://youtube.com/@mosab.2x?si=BWVBFIbLTJqrqSed" target="_blank" title="YouTube">
+      <svg viewBox="0 0 24 24"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+    </a>
+    <a class="fb" href="https://www.facebook.com/profile.php?id=61596551396248" target="_blank" title="Facebook">
+      <svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.89v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.09 24 18.1 24 12.07z"/></svg>
+    </a>
+    <a class="tg" href="https://t.me/Mosab2X" target="_blank" title="Telegram">
+      <svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm4.95 6.224c.1-.002.321.023.465.14a.5.5 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+    </a>
+    <a class="ig" href="https://www.instagram.com/m.o.s.a.b.2.x" target="_blank" title="Instagram">
+      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+    </a>
+    <a class="wa" href="https://wa.me/249968668889" target="_blank" title="WhatsApp">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>🔥 100+</b><span>مود وملف</span></div>
+    <div class="stat"><b>⚡ 24/7</b><span>دعم سريع</span></div>
+    <div class="stat"><b>✅ آمن</b><span>بدون باند</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>🔥 المودات الأكثر طلباً</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">🎯</div><h3>مود ثبات الايم 90 FPS</h3><p>ثبات خرافي + سلاسة عالية لجميع الأجهزة</p><a href="https://wa.me/249968668889?text=عايز%20مود%20ثبات%20الايم" target="_blank">تحميل الآن</a></div>
+    <div class="card"><div class="icon">👁️</div><h3>مود كشف الأماكن</h3><p>شوف أعداءك قبل ما يشوفوك</p><a class="purple" href="https://wa.me/249968668889?text=عايز%20مود%20كشف%20الاماكن" target="_blank">تحميل الآن</a></div>
+    <div class="card"><div class="icon">⚡</div><h3>ملف 120 FPS</h3><p>لأجهزة الضعيفة والمتوسطة - بدون لاق</p><a class="green" href="https://wa.me/249968668889?text=عايز%20ملف%20120%20FPS" target="_blank">تحميل الآن</a></div>
+    <div class="card"><div class="icon">🛡️</div><h3>ملف الحساسية الاحترافية</h3><p>أفضل حساسية للمحترفين</p><a class="blue" href="https://t.me/Mosab2X" target="_blank">في التيليجرام</a></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="banner">
+    <h3>📢 تابعنا على التيليجرام</h3>
+    <p>كل المودات الجديدة بتنزل هناك أول بأول</p>
+    <a href="https://t.me/Mosab2X" target="_blank">انضم للقناة 🔵</a>
+  </div>
+</div>
+
+<div class="section">
+  <h2>🎬 آخر الفيديوهات</h2>
+  <div class="videos">
+    <div class="video">
+      <img src="https://i.ytimg.com/vi/dQw4w9WgXcQ/maxresdefault.jpg">
+      <div><h3>شرح تركيب المود الجديد - ببجي موبايل</h3><p>شاهد الطريقة الصحيحة بالكامل بدون مشاكل</p><a href="https://youtube.com/@mosab.2x" target="_blank">شاهد على يوتيوب ▶️</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>📱 تابعني على كل المنصات</h2>
+  <div class="grid">
+    <div class="card"><h3>📺 يوتيوب</h3><p>شروحات ومودات جديدة كل أسبوع</p><a style="background:#ff0000;color:#fff" href="https://youtube.com/@mosab.2x" target="_blank">متابعة</a></div>
+    <div class="card"><h3>📘 فيسبوك</h3><p>آخر الأخبار والعروض</p><a style="background:#1877F2;color:#fff" href="https://www.facebook.com/profile.php?id=61596551396248" target="_blank">متابعة</a></div>
+    <div class="card"><h3>✈️ تيليجرام</h3><p>الملفات بتنزل هنا أول</p><a style="background:#229ED9;color:#fff" href="https://t.me/Mosab2X" target="_blank">انضم</a></div>
+    <div class="card"><h3>📸 انستقرام</h3><p>صور وستوريات يومية</p><a style="background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);color:#fff" href="https://www.instagram.com/m.o.s.a.b.2.x" target="_blank">متابعة</a></div>
+  </div>
+</div>
+
+<footer>
+  MOSAB STORE © 2026 - جميع الحقوق محفوظة<br>
+  صُنع بـ ❤️ بواسطة مصعب
+</footer>
+
+<a class="float-wa" href="https://wa.me/249968668889" target="_blank">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
 </body>
-</html>
+                                                   </html>
