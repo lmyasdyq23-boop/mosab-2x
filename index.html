@@ -2,142 +2,118 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#d71920">
-<title>MOSAB-STORE | متجر مصعب</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08090d">
+<title>MOSAB2X | Official Links</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
-:root{--red:#d71920;--green:#087a3e;--black:#151515;--white:#fff;--gray:#f3f4f6;--gold:#e5bd57}
-*{box-sizing:border-box}body{margin:0;background:var(--gray);color:#171717;font-family:Tahoma,Arial,sans-serif}
-header{background:linear-gradient(110deg,var(--green) 0 25%,var(--white) 25% 50%,var(--black) 50% 75%,var(--red) 75%);padding:5px}
-.top{background:#171717;color:white;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{font-size:23px;font-weight:900}.brand small{display:block;font-size:12px;color:#ddd;margin-top:5px;font-weight:400}
-.login{background:var(--gold);border:0;padding:11px 18px;border-radius:12px;font-weight:bold}
-main{max-width:1000px;margin:auto;padding:18px}
-.hero{background:linear-gradient(135deg,#151515,#333 60%,#087a3e);color:white;padding:30px 24px;border-radius:22px;margin:12px 0 20px}
-.hero h1{font-size:27px;margin:0 0 12px}.hero p{line-height:1.9;color:#eee}.hero button,.primary{background:var(--red);color:white;border:0;border-radius:11px;padding:13px 18px;font-weight:bold;cursor:pointer}
-.searchrow{display:flex;gap:9px;margin:18px 0}.searchrow input{flex:1;min-width:0}
-input,textarea,select{font:inherit;padding:12px;border:1px solid #d4d4d4;border-radius:10px;background:white;width:100%;outline-color:var(--green)}
-.section-title{display:flex;justify-content:space-between;align-items:center;margin:25px 0 12px}.section-title h2{font-size:21px;margin:0}
-.categories{display:flex;gap:9px;overflow-x:auto;padding:4px 0 12px}
-.cat{white-space:nowrap;border:1px solid #ddd;background:white;border-radius:12px;padding:12px 18px;cursor:pointer}
-.cat.active{background:var(--green);color:white;border-color:var(--green)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
-.card{background:white;border-radius:16px;overflow:hidden;border:1px solid #e5e5e5;box-shadow:0 3px 12px #0000000b}
-.preview{height:155px;background:#e8e8e8;display:flex;align-items:center;justify-content:center;color:#666;overflow:hidden}
-.preview img{width:100%;height:100%;object-fit:cover}.cardbody{padding:13px}
-.cardbody h3{margin:0 0 8px;font-size:17px}.meta{font-size:12px;color:#666;margin-bottom:12px}
-.actions{display:flex;gap:8px}.actions a,.actions button{flex:1;text-align:center;text-decoration:none;border:0;border-radius:9px;padding:10px 6px;font-weight:bold;cursor:pointer;font-size:13px}
-.download{background:var(--green);color:white}.share{background:#eee;color:#222}
-.empty{background:white;border:1px dashed #aaa;border-radius:14px;text-align:center;padding:28px;color:#666;grid-column:1/-1}
-.admin{margin:28px 0;background:white;border-radius:18px;padding:18px;border-top:5px solid var(--red)}
-.admin h2{margin:0 0 8px}.hint{font-size:13px;color:#666;line-height:1.8}
-.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}
-label{display:block;font-size:13px;font-weight:bold;margin-bottom:6px}
-.field{min-width:0}.field input,.field select,.field textarea{margin-top:6px}
-.preview-local{margin-top:10px;max-width:180px;max-height:130px;border-radius:10px;display:none;object-fit:cover}
-footer{text-align:center;padding:22px;color:#555;font-size:12px}
-@media(max-width:600px){main{padding:13px}.hero h1{font-size:23px}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.top{padding:14px}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ font-family:'Cairo',sans-serif;
+ min-height:100vh;
+ color:white;
+ background:
+ radial-gradient(ellipse at 0% 0%,#D2103440,transparent 45%),
+ radial-gradient(ellipse at 100% 100%,#00722940,transparent 45%),
+ #08090d;
+ display:flex;justify-content:center;padding:35px 17px;
+}
+.container{width:100%;max-width:440px;text-align:center}
+.profile-photo{
+ width:155px;height:155px;margin:0 auto 17px;border-radius:50%;
+ overflow:hidden;
+ padding:4px;
+ background:conic-gradient(#D21034 0 25%,#fff 0 50%,#000 0 75%,#007229 0 100%);
+ box-shadow:0 0 25px #D2103455,0 0 55px #00722933;
+}
+.profile-photo img{
+ width:100%;height:100%;object-fit:cover;object-position:center 35%;
+ display:block;border-radius:50%;border:3px solid #08090d;
+}
+h1{
+ font-size:25px;font-weight:900;color:#fff;margin-bottom:9px;
+ display:flex;align-items:center;justify-content:center;gap:6px;
+}
+.verified{position:relative;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;flex-shrink:0}
+.verified .star{font-size:26px;color:#000;line-height:1}
+.verified .check{position:absolute;font-size:13px;font-weight:900;color:#fff;top:50%;left:50%;transform:translate(-50%,-50%)}
+.tagline{color:#e9e5dc;font-size:14px;font-weight:700;margin-bottom:24px}
+.tagline span{color:#fff}
+.divider{
+ width:180px;height:5px;margin:0 auto 25px;border-radius:10px;overflow:hidden;
+ background:linear-gradient(90deg,#D21034 0 33%,#fff 33% 66%,#000 66% 100%);
+ box-shadow:0 0 0 1px #ffffff22;
+ position:relative;
+}
+.divider::after{
+ content:"";position:absolute;inset:0;
+ background:linear-gradient(90deg,transparent,#007229 50%,transparent);
+ opacity:.35;
+}
+.links{display:flex;flex-direction:column;gap:14px}
+.social{
+ display:flex;align-items:center;justify-content:space-between;min-height:70px;
+ padding:12px 17px;text-decoration:none;color:white;
+ border:1px solid #ffffff20;border-radius:17px;
+ background:linear-gradient(110deg,#ffffff12,#ffffff04);
+ backdrop-filter:blur(15px);box-shadow:0 5px 18px #0005;transition:.3s ease;
+}
+.social:hover{transform:translateY(-4px);border-color:#007229;box-shadow:0 8px 25px #D2103425}
+.left{display:flex;align-items:center;gap:14px}
+.icon{width:44px;height:44px;display:flex;justify-content:center;align-items:center;border-radius:13px;font-size:24px;background:#ffffff10}
+.youtube .icon{color:#ff0033}
+.facebook .icon{color:#1877f2}
+.telegram .icon{color:#29a9eb}
+.instagram .icon{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);color:white}
+.whatsapp .icon,.channel .icon{color:#25d366}
+.name{font-size:15px;font-weight:800}
+.arrow{color:#007229;font-size:18px}
+.footer{margin-top:28px;color:#888;font-size:11px}
+.footer span{color:#fff}
+.sudan-flag{font-size:22px}
+@media(max-width:360px){
+ h1{font-size:21px}.social{min-height:64px}.profile-photo{width:140px;height:140px}
+}
 </style>
 </head>
 <body>
-<header><div class="top"><div class="brand">MOSAB-STORE <small>متجرك الرقمي في مكان واحد 🇸🇩</small></div><button class="login" onclick="document.getElementById('admin').scrollIntoView({behavior:'smooth'})">إضافة منشور</button></div></header>
-<main>
-<section class="hero"><h1>كل ملفاتك المفضلة في مكان واحد</h1><p>اكتشف مودات الألعاب والملفات والتطبيقات والشروحات. أضف منشوراتك مع معاينة الصور وروابط التحميل.</p><button onclick="document.getElementById('items').scrollIntoView({behavior:'smooth'})">استكشف المتجر</button></section>
-<div class="searchrow"><input id="search" placeholder="ابحث عن مود أو ملف أو تطبيق..." oninput="render()"><button class="cat" onclick="document.getElementById('search').value='';render()">مسح</button></div>
-<div class="section-title"><h2>تصفح الأقسام</h2><span id="count">0 عنصر</span></div>
-<nav class="categories" id="categories">
-<button class="cat active" data-cat="الكل" onclick="setCategory(this)">الكل</button>
-<button class="cat" data-cat="المودات" onclick="setCategory(this)">المودات</button>
-<button class="cat" data-cat="الملفات" onclick="setCategory(this)">الملفات</button>
-<button class="cat" data-cat="التطبيقات" onclick="setCategory(this)">التطبيقات</button>
-<button class="cat" data-cat="الألعاب" onclick="setCategory(this)">الألعاب</button>
-<button class="cat" data-cat="الشروحات" onclick="setCategory(this)">الشروحات</button>
-</nav>
-<div class="section-title" id="items"><h2>أحدث الإضافات</h2></div>
-<section class="grid" id="cards"></section>
-
-<section class="admin" id="admin">
-<h2>لوحة إضافة منشور</h2>
-<p class="hint">اختر صورة من هاتفك لمعاينتها محلياً، ثم اكتب رابط التحميل من MediaFire. اضغط «نشر» ليظهر المنشور في المتجر على هذا المتصفح.</p>
-<form id="postForm">
-<div class="formgrid">
-<div class="field"><label for="title">اسم المنشور *</label><input id="title" required placeholder="مثال: مود بص إيسوزو"></div>
-<div class="field"><label for="category">القسم *</label><select id="category" required><option value="المودات">المودات</option><option value="الملفات">الملفات</option><option value="التطبيقات">التطبيقات</option><option value="الألعاب">الألعاب</option><option value="الشروحات">الشروحات</option></select></div>
-<div class="field full"><label for="description">وصف المنشور</label><textarea id="description" rows="2" placeholder="اكتب وصفاً مختصراً..."></textarea></div>
-<div class="field full"><label for="imageFile">صورة المعاينة من الهاتف</label><input id="imageFile" type="file" accept="image/*"><img id="localPreview" class="preview-local" alt="معاينة الصورة المختارة"></div>
-<div class="field full"><label for="imageUrl">أو رابط صورة مباشر (اختياري)</label><input id="imageUrl" type="url" placeholder="https://..."></div>
-<div class="field full"><label for="mediafire">رابط التحميل من MediaFire *</label><input id="mediafire" type="url" required placeholder="https://www.mediafire.com/file/..."></div>
-<div class="field full"><label for="youtube">رابط فيديو YouTube (اختياري)</label><input id="youtube" type="url" placeholder="https://youtu.be/..."></div>
+<div class="container">
+ <div class="profile-photo">
+  <img src="2093806.png" alt="MOSAB2X">
+ </div>
+ <h1>𝐌𝐎𝐒𝐀𝐁𝟐𝐗 <span class="sudan-flag">🇸🇩</span> <span class="verified"><span class="star">✹</span><span class="check">✓</span></span></h1>
+ <p class="tagline">
+  <span class="verified" style="width:20px;height:20px;"><span class="star" style="font-size:20px;">✹</span><span class="check" style="font-size:10px;">✓</span></span> خليك معانا في كل مكان 🇸🇩
+ </p>
+ <div class="divider"></div>
+ <div class="links">
+  <a class="social youtube" href="https://youtube.com/@mosab.2x?si=BWVBFIbLTJqrqSed" target="_blank" rel="noopener">
+   <div class="left"><div class="icon"><i class="fa-brands fa-youtube"></i></div><span class="name">YouTube</span></div>
+   <i class="fa-solid fa-arrow-left arrow"></i>
+  </a>
+  <a class="social facebook" href="https://www.facebook.com/profile.php?id=61596551396248" target="_blank" rel="noopener">
+   <div class="left"><div class="icon"><i class="fa-brands fa-facebook"></i></div><span class="name">Facebook</span></div>
+   <i class="fa-solid fa-arrow-left arrow"></i>
+  </a>
+  <a class="social telegram" href="https://t.me/Mosab2X" target="_blank" rel="noopener">
+   <div class="left"><div class="icon"><i class="fa-brands fa-telegram"></i></div><span class="name">Telegram</span></div>
+   <i class="fa-solid fa-arrow-left arrow"></i>
+  </a>
+  <a class="social instagram" href="https://www.instagram.com/m.o.s.a.b.2.x?knvt=OXNtdTJ3ZG9pcnIw" target="_blank" rel="noopener">
+   <div class="left"><div class="icon"><i class="fa-brands fa-instagram"></i></div><span class="name">Instagram</span></div>
+   <i class="fa-solid fa-arrow-left arrow"></i>
+  </a>
+  <a class="social whatsapp" href="https://chat.whatsapp.com/LYJM1xtNNnU5ZHGOMyaTXF?s=cl&p=a&iam=2" target="_blank" rel="noopener">
+   <div class="left"><div class="icon"><i class="fa-brands fa-whatsapp"></i></div><span class="name">قروبنا على واتساب</span></div>
+   <i class="fa-solid fa-arrow-left arrow"></i>
+  </a>
+  <a class="social channel" href="https://whatsapp.com/channel/0029VbAqerXGE56hicqqyU1Y" target="_blank" rel="noopener">
+   <div class="left"><div class="icon"><i class="fa-brands fa-whatsapp"></i></div><span class="name">قناتنا على واتساب</span></div>
+   <i class="fa-solid fa-arrow-left arrow"></i>
+  </a>
+ </div>
+ <div class="footer"><span>𝐌𝐎𝐒𝐀𝐁𝟐𝐗 🇸🇩</span> © جميع الحقوق محفوظة</div>
 </div>
-<p style="margin-top:14px"><button class="primary" type="submit">نشر المنشور</button> <button class="cat" type="button" onclick="resetForm()">تفريغ الحقول</button></p>
-</form>
-<p class="hint">مهم: هذه نسخة HTML محلية تجريبية. المنشورات تُحفظ في تخزين المتصفح على نفس الهاتف، ولا تُرفع إلى الإنترنت تلقائياً. ارفع ملف التحميل إلى MediaFire أولاً ثم الصق رابطه هنا. لجعل المنشورات تظهر لكل الزوار نحتاج لاحقاً إلى Firebase وقاعدة بيانات.</p>
-</section>
-</main>
-<footer>MOSAB-STORE © متجر مصعب الرقمي | ألوان علم السودان 🇸🇩</footer>
-<script>
-const KEY='mosab_store_posts_v2';
-let posts=[];
-let activeCategory='الكل';
-try{posts=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(posts))posts=[]}catch(e){posts=[]}
-let chosenImage='';
-const imageInput=document.getElementById('imageFile');
-imageInput.addEventListener('change',()=>{
- const file=imageInput.files&&imageInput.files[0],img=document.getElementById('localPreview');
- if(!file){chosenImage='';img.style.display='none';return}
- if(!file.type.startsWith('image/')){alert('اختر ملف صورة فقط');imageInput.value='';return}
- const reader=new FileReader();
- reader.onload=()=>{chosenImage=reader.result;img.src=chosenImage;img.style.display='block'};
- reader.readAsDataURL(file);
-});
-function setCategory(btn){
- activeCategory=btn.dataset.cat;
- document.querySelectorAll('.cat[data-cat]').forEach(b=>b.classList.toggle('active',b===btn));
- render();
-}
-function safe(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function validUrl(value){try{const u=new URL(value);return u.protocol==='https:'||u.protocol==='http:'}catch(e){return false}}
-function render(){
- const q=document.getElementById('search').value.trim().toLowerCase();
- const filtered=posts.filter(p=>(activeCategory==='الكل'||p.category===activeCategory)&&(`${p.title} ${p.description} ${p.category}`).toLowerCase().includes(q));
- document.getElementById('count').textContent=filtered.length+' عنصر';
- const box=document.getElementById('cards');
- if(!filtered.length){box.innerHTML='<div class="empty">لا توجد منشورات في هذا القسم حالياً.<br>أضف منشوراً من لوحة الإضافة أسفل الصفحة.</div>';return}
- box.innerHTML=filtered.map(p=>`<article class="card">
- <div class="preview">${p.image?`<img src="${p.image}" alt="${safe(p.title)}">`:'<span>لا توجد صورة معاينة</span>'}</div>
- <div class="cardbody"><h3>${safe(p.title)}</h3><div class="meta">${safe(p.category)}${p.date?' • '+safe(p.date):''}</div>
- <p>${safe(p.description)}</p><div class="actions"><a class="download" href="${safe(p.mediafire)}" target="_blank" rel="noopener">تحميل</a>
- ${p.youtube?`<a class="share" href="${safe(p.youtube)}" target="_blank" rel="noopener">مشاهدة</a>`:`<button class="share" onclick="sharePost('${safe(p.title).replace(/'/g,'&#39;')}')">مشاركة</button>`}</div>
- </div></article>`).join('');
-}
-function sharePost(title){
- if(navigator.share)navigator.share({title:'MOSAB-STORE',text:title}).catch(()=>{});
- else if(navigator.clipboard)navigator.clipboard.writeText(title).then(()=>alert('تم نسخ اسم المنشور'));
- else alert(title);
-}
-function resetForm(){document.getElementById('postForm').reset();chosenImage='';const img=document.getElementById('localPreview');img.src='';img.style.display='none'}
-document.getElementById('postForm').addEventListener('submit',e=>{
- e.preventDefault();
- const title=document.getElementById('title').value.trim();
- const category=document.getElementById('category').value;
- const description=document.getElementById('description').value.trim();
- const mediafire=document.getElementById('mediafire').value.trim();
- const youtube=document.getElementById('youtube').value.trim();
- const imageUrl=document.getElementById('imageUrl').value.trim();
- if(!validUrl(mediafire)){alert('أدخل رابط MediaFire صحيحاً يبدأ بـ https://');return}
- if(youtube&&!validUrl(youtube)){alert('رابط YouTube غير صحيح');return}
- if(imageUrl&&!validUrl(imageUrl)){alert('رابط الصورة غير صحيح');return}
- const image=chosenImage||imageUrl;
- const post={id:Date.now(),title,category,description,mediafire,youtube,image,date:new Date().toLocaleDateString('ar')};
- try{
-  posts.unshift(post);localStorage.setItem(KEY,JSON.stringify(posts));
- }catch(err){posts.shift();alert('مساحة التخزين غير كافية. استخدم رابط صورة بدلاً من صورة كبيرة، أو قلل حجم الصورة.');return}
- activeCategory='الكل';document.querySelectorAll('.cat[data-cat]').forEach(b=>b.classList.toggle('active',b.dataset.cat==='الكل'));
- document.getElementById('search').value='';render();resetForm();
- document.getElementById('items').scrollIntoView({behavior:'smooth'});
- alert('تم نشر المنشور في هذه النسخة المحلية بنجاح');
-});
-render();
-</script>
 </body>
 </html>
